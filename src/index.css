@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f5f5f5;
+}
+
+#root {
+  height: 100vh;
+}
+
+.app-root {
+  height: 100vh;
+}
+
+/* лёгкий скролл для чата */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+/* Немного воздуха внутри основной части */
+.main {
+  background: #ffffff;
+}
+
+/* Отступы между событиями */
+.fc .fc-timegrid-event {
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+/* Базовый стиль событий */
+.fc .fc-event {
+  border-radius: 6px;
+  border-width: 1px;
+  border-style: solid;
+  overflow: hidden;
+  opacity: 1 !important; /* не тускнить прошедшие события */
+}
+
+/* текст внутри события берёт цвет от события */
+.fc .fc-event-main {
+  color: inherit;
+}
+
+/* Типы событий — более насыщенные цвета */
+.fc-event-work {
+  background-color: #bae7ff; /* голубой */
+  border-color: #1890ff;
+  color: #002766;
+}
+
+.fc-event-event {
+  background-color: #f9c6ff; /* фиолетовый */
+  border-color: #722ed1;
+  color: #22075e;
+}
+
+.fc-event-food {
+  background-color: #ffe7ba; /* оранжевый */
+  border-color: #fa8c16;
+  color: #613400;
+}
+
+.fc-event-presentation {
+  background-color: #ffccc7; /* красноватый */
+  border-color: #f5222d;
+  color: #5c0011;
+}
+
+.fc-event-default {
+  background-color: #ddeeff;
+  border-color: #99bbff;
+  color: #102039;
+}
